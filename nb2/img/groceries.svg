@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 322" width="820" height="322" role="img" aria-label="A bag of groceries next to a phone showing a meal plan.">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eceee8"/>
+      <stop offset="1" stop-color="#f3f1ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="322" fill="url(#wall)"/>
+
+  <!-- counter -->
+  <rect x="0" y="250" width="820" height="72" fill="#d8cdbd"/>
+  <rect x="0" y="250" width="820" height="4" fill="#c8bca9"/>
+  <ellipse cx="420" cy="254" rx="290" ry="7" fill="#b9ad99" opacity=".45"/>
+
+  <!-- phone with a meal plan (no app name, no logo) -->
+  <g>
+    <rect x="196" y="98" width="88" height="154" rx="13" fill="#2b2f36"/>
+    <rect x="202" y="108" width="76" height="134" rx="7" fill="#f7f8fa"/>
+    <rect x="210" y="116" width="40" height="6" rx="3" fill="#9aa8b6"/>
+    <g fill="#c9d1da">
+      <rect x="222" y="134" width="46" height="6" rx="3"/>
+      <rect x="222" y="156" width="38" height="6" rx="3"/>
+      <rect x="222" y="178" width="44" height="6" rx="3"/>
+      <rect x="222" y="200" width="34" height="6" rx="3"/>
+      <rect x="222" y="222" width="40" height="6" rx="3"/>
+    </g>
+    <g fill="#8fb38a">
+      <circle cx="213" cy="137" r="4"/>
+      <circle cx="213" cy="159" r="4"/>
+      <circle cx="213" cy="181" r="4"/>
+    </g>
+    <g fill="none" stroke="#c3cbd4" stroke-width="1.6">
+      <circle cx="213" cy="203" r="3.4"/>
+      <circle cx="213" cy="225" r="3.4"/>
+    </g>
+  </g>
+
+  <!-- produce sticking out of the bag -->
+  <rect x="-13" y="-66" width="26" height="132" rx="13" fill="#d9a35b" transform="translate(452 98) rotate(17)"/>
+  <g stroke="#c48a45" stroke-width="2.4" stroke-linecap="round" transform="translate(452 98) rotate(17)">
+    <path d="M-7 -44 L5 -38"/><path d="M-7 -22 L5 -16"/><path d="M-7 0 L5 6"/>
+  </g>
+  <g fill="#7fa36b">
+    <ellipse cx="352" cy="114" rx="22" ry="30" transform="rotate(-20 352 114)"/>
+    <ellipse cx="378" cy="100" rx="20" ry="34" transform="rotate(6 378 100)"/>
+  </g>
+  <ellipse cx="398" cy="112" rx="16" ry="26" fill="#6e9460" transform="rotate(24 398 112)"/>
+  <g stroke="#5f8a52" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M378 128 L378 78"/><path d="M352 136 L344 96"/>
+  </g>
+
+  <!-- paper bag -->
+  <path d="M326 128 L474 128 L482 252 L318 252 Z" fill="#c9a77c"/>
+  <rect x="322" y="122" width="156" height="14" rx="2" fill="#b8956a"/>
+  <path d="M336 146 L330 246" stroke="#b8956a" stroke-width="2" opacity=".6"/>
+  <path d="M464 146 L470 246" stroke="#b8956a" stroke-width="2" opacity=".6"/>
+
+  <!-- milk carton (no label text) -->
+  <rect x="500" y="172" width="52" height="80" fill="#f4f4f1" stroke="#d6d5cf" stroke-width="1.5"/>
+  <path d="M500 172 L526 146 L552 172 Z" fill="#e7e6e0" stroke="#d6d5cf" stroke-width="1.5"/>
+  <rect x="516" y="138" width="20" height="9" fill="#e7e6e0" stroke="#d6d5cf" stroke-width="1.5"/>
+  <rect x="501" y="200" width="50" height="16" fill="#9db4cf"/>
+
+  <!-- apples -->
+  <circle cx="586" cy="236" r="16" fill="#c8564b"/>
+  <circle cx="616" cy="238" r="14" fill="#d47a4e"/>
+  <path d="M586 220 C 588 214, 592 212, 596 212" stroke="#6a4a32" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="594" cy="216" rx="6" ry="3" fill="#7fa36b" transform="rotate(-25 594 216)"/>
+</svg>
